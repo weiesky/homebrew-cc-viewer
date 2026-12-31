@@ -4,8 +4,8 @@ class CcViewer < Formula
   desc "Vibe Coding toolkit for Claude Code with Web Viewer + Logger"
   homepage "https://github.com/weiesky/cc-viewer"
   # NOTE: url + sha256 自动由 .github/workflows/bump-homebrew.yml 维护，发版后会跨 repo PR 更新
-  url "https://registry.npmjs.org/cc-viewer/-/cc-viewer-1.9.58.tgz"
-  sha256 "8ac3e7af5778e9917e95b830b42092305ddb5cb4c4098d85b710363e5dbeeeaa"
+  url "https://registry.npmjs.org/cc-viewer/-/cc-viewer-1.9.59.tgz"
+  sha256 "03163e3da0b555fe3095a0fe7582727cad8b556cbdb6c27000840a9f286d5a58"
   license "MIT"
 
   depends_on "node"
